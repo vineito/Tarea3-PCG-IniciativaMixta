@@ -23,4 +23,4 @@ Herramienta interactiva desarrollada en **Unity 6 (C#)** para la asignatura *Int
 ## Instalación y Ejecución Local
 1. Clonar este repositorio:
    ```bash
-   git clone [https://github.com/vineito/Tarea3-PCG-IniciativaMixta.git](https://github.com/vineito/Tarea3-PCG-IniciativaMixta.git)
+   git clone https://github.com/vineito/Tarea3-PCG-IniciativaMixta.git
